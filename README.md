@@ -9,7 +9,7 @@ C'est donc dans cette optique que je me suis lancé le défi de faire un drone s
 Pour réaliser la forme de ce drone, je me suis inspiré de 3 types d'avion qui sont les [planeurs](https://fr.wikipedia.org/wiki/Planeur#), les [ailes volantes](https://fr.wikipedia.org/wiki/Aile_volante#) et les [BWB](https://fr.wikipedia.org/wiki/Fuselage_int%C3%A9gr%C3%A9#Avantages) (Blended Wing Body). Mon objectif est donc de faire un mélange de ces 3 types pour essayer de récupérer un maximum de leurs avantages et avoir un drone plutôt unique et performant.
 
 ## Organisation du dépôt
-Pour faciliter la compréhension et l'évolution des drones au cours du temps et de mes découvertes, j'ai créé des dossiers pour chacune de mes tentatives (Endurance1, 2, 3, etc) avec à l'intérieur un README expliquant mon idée et mon cheminement vers le modèle que vous pourrez voir en photo. J'ai également déposé dans ces dossiers le fichier stl (fichier pour les modèles 3D) pour que vous puissiez les télécharger et les ouvrir dans le logiciel CAO de votre choix.
+Pour faciliter la compréhension et montrer l'évolution des drones au cours du temps et de mes découvertes, j'ai créé des dossiers pour chacune de mes tentatives (Endurance1, 2, 3, etc) avec à l'intérieur un README expliquant mon idée et mon cheminement vers le modèle que vous pourrez voir en photo. J'ai également déposé dans ces dossiers le fichier stl (fichier pour les modèles 3D) pour que vous puissiez les télécharger et les ouvrir dans le logiciel CAO de votre choix.
 
 ## Lexique de la CAO
 Les outils de création 3D dans Onshape se divisent entre les modes d'action (communs à presque toutes les fonctions), les outils de génération primaire à partir d'esquisses, et les outils d'usinage ou de modification de corps existants.
